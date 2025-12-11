@@ -1,0 +1,147 @@
+body {
+    background: linear-gradient(135deg, #ffd6e8, #fff0f7);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    text-align: center;
+    padding: 40px 20px;
+    color: #5b1f3f;
+}
+
+.title {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    color: #d94b87;
+    text-shadow: 1px 1px 2px #ffedf4;
+}
+
+.ladder {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.word-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.letter-box {
+    width: 45px;
+    height: 55px;
+    border: 2px solid #e79bb5;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffe9f3;
+}
+
+.word-row.correct .letter-box {
+    background: #ffb7d4;
+    border-color: #e65f8f;
+    transition: 0.3s ease;
+}
+
+input {
+    width: 100%;
+    height: 100%;
+    font-size: 28px;
+    text-transform: uppercase;
+    text-align: center;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #b11264;
+}
+
+.clue-box {
+    margin-top: 50px;
+    background: #ffe1ef;
+    padding: 20px 30px;
+    display: inline-block;
+    border-radius: 10px;
+    font-size: 18px;
+    border: 2px solid #ef8db4;
+    min-height: 60px;
+    max-width: 600px;
+}
+
+.feedback {
+    margin-top: 30px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #a91868;
+}
+
+/* ========================= */
+/*  RESPONSIVE PARA CELULAR  */
+/* ========================= */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .title {
+        font-size: 22px;
+        margin-bottom: 25px;
+    }
+
+    .ladder {
+        gap: 18px;
+    }
+
+    .word-row {
+        gap: 6px;
+    }
+
+    .letter-box {
+        width: 38px;
+        height: 48px;
+    }
+
+    input {
+        font-size: 22px;
+    }
+
+    .clue-box {
+        width: 100%;
+        font-size: 16px;
+        padding: 15px;
+        margin-top: 35px;
+    }
+
+    .feedback {
+        font-size: 18px;
+        margin-top: 20px;
+    }
+}
+
+/* ============================== */
+/*  RESPONSIVE PARA TABLETS       */
+/* ============================== */
+
+@media (max-width: 768px) {
+
+    .title {
+        font-size: 26px;
+    }
+
+    .letter-box {
+        width: 42px;
+        height: 52px;
+    }
+
+    input {
+        font-size: 26px;
+    }
+
+    .clue-box {
+        max-width: 90%;
+        font-size: 17px;
+    }
+}
